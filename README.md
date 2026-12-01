@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Dev 👋
 
-<!--
-**mikey1277/mikey1277** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer building agents, MCP servers and LLM automations. Advisor at [Pattern Automation](https://patternautomation.com), previously its co-founder and CTO (2024 to 2026), where I built AI automations for clients.
 
-Here are some ideas to get you started:
+**What I'm working on**
+- Running my own agent stack on a VPS (an orchestration layer plus Hermes agents), controlled from Telegram, a web UI and a desktop app
+- Building agents from scratch in Python: tool calling, LLM APIs and MCP servers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Find me**
+[LinkedIn](https://www.linkedin.com/in/devakeenandan/) · [Pattern Automation](https://patternautomation.com)
+
+
+
+
+
+
+
